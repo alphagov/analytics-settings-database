@@ -82,5 +82,15 @@
     "type": "JSON",
     "name": "grouping_rule",
     "mode": "NULLABLE"
+  },
+  {
+    "type": "STRING",
+    "name": "display_name",
+    "mode": "NULLABLE"
+  },
+  {
+    "type": "STRING",
+    "name": "description",
+    "mode": "NULLABLE"
   }
 ]

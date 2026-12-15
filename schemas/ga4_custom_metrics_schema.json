@@ -2,7 +2,7 @@
   {
     "mode": "NULLABLE",
     "name": "measurement_unit",
-    "type": "INTEGER"
+    "type": "STRING"
   },
   {
     "mode": "NULLABLE",
